@@ -2,12 +2,6 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/sereyvadthnaly/sereyvadthnaly/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=true" height="150" alt="languages graph"  />
-</div>
-
-###
-
 <img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExankxY2oycHFzNHZjMHRjcnhoY2JidW03YTV0NTdoYW1paDJvdTJ2MyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/n5yILgbSLa7x2UL7hw/giphy.gif"  />
 
 ###
