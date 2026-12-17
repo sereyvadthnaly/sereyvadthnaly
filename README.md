@@ -1,8 +1,16 @@
-<h2 data-importer="text" align="left">Hello👋! My name is Sereyvadthna, and I'm a student at Western University.</h2>
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+</div>
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExankxY2oycHFzNHZjMHRjcnhoY2JidW03YTV0NTdoYW1paDJvdTJ2MyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/n5yILgbSLa7x2UL7hw/giphy.gif"  />
+<br clear="both">
+
+<h1 data-importer="text" align="left">Hi 👋! My name is Sereyvadthna, and I'm a student at Western University.</h1>
+
+###
+
+<img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExejhrMGNmZXd6OWUwZ3kxaDZ5ZzNrdG1ibHAxOXVmcmY4OGEwanZ3cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/113A68I5eK95EA/giphy.gif"  />
 
 ###
 
@@ -28,5 +36,13 @@
   <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo"  />
   <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="facebook logo"  />
 </div>
+
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sereyvadthnaly/sereyvadthnaly/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sereyvadthnaly/sereyvadthnaly/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sereyvadthnaly/sereyvadthnaly/pacman-output/galaga-contribution-graph.svg?game=galaga">
+</picture>
 
 ###
